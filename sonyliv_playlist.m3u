@@ -2,7 +2,9 @@
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 06:50:28 AM 29-11-2026
+# last_update: 07:20:26 AM 29-11-2026
 
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029986/1795622273055554_DP_World_Tour_BMW_PGA_day4_landscape_thumb.jpg" group-title="Live Sports",BMW Australian PGA Championship - Day 4 - DP World Tour
+https://sonydaimenew.akamaized.net/hls/live/2120304/Golf_BMW2811/ENG/master.m3u8?hdnea=exp=1795965186~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=6ff5022463359fda88c68e669cb0c141d70b0c9076f3cbc1fc6dd170e758372f
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg" group-title="Live Sports",2nd Test - Day 3 - India Tour of New Zealand 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-INDNZ/master.m3u8?hdnea=exp=1795963428~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=425cf9cd7f8bd4f5af1f471691d83dd5f8f3a494e4deff764e5cb3a45afac84d
+https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-INDNZ/master.m3u8?hdnea=exp=1795965186~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=6ff5022463359fda88c68e669cb0c141d70b0c9076f3cbc1fc6dd170e758372f
