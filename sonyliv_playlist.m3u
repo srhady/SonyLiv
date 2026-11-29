@@ -2,9 +2,7 @@
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 05:50:31 PM 29-11-2026
+# last_update: 06:20:30 PM 29-11-2026
 
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030172/1795785613593736_Sail-GP_Mubadala-Abu-Dhabi_Day-2_live_landscape_thumb.jpg" group-title="Live Sports",Mubadala Abu Dhabi Sail GP - Day 2 - Sail GP 2026
-https://sonydaimenew.akamaized.net/hls/live/2120301/Sail_Mub2911/ENG/master.m3u8?hdnea=exp=1796003030~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=4b7dc1e101fb16628a7d787da07a2d28e030a92c86c9ae1939d2d08170c29bce
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029519/1795048986000601_ISL26_FC_GOA_vs_Kerala_Blasters_landscape_thumb.jpg" group-title="Live Sports",FC Goa vs Kerala Blasters FC - MG Indian Super League 2026-27
-https://sonydaimenew.akamaized.net/hls/live/2120299/Footlive2911/ENG/master.m3u8?hdnea=exp=1796003031~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=f0398ecba39ec6b366b8b350c950c726135811a6f1e6ba54aa7dd295533ff5d3
+https://sonydaimenew.akamaized.net/hls/live/2120299/Footlive2911/ENG/master.m3u8?hdnea=exp=1796004829~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=2249ef790bc7b75c1bd296c808470a05276002f5a6645a0eee66e6e08cbaf5f0
