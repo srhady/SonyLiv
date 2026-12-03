@@ -2,5 +2,7 @@
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 12:50:32 AM 02-12-2026
+# last_update: 11:03:30 AM 03-12-2026
 
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030354/1796028832079818_DP-World_27_Australian-Open_Day-1_landscape_thumb.jpg" group-title="Live Sports",Capital.com Australian Open - Day 1 - DP World Tour
+https://sonydaimenew.akamaized.net/hls/live/2120299/Golf_Cap0312/ENG/master.m3u8?hdnea=exp=1796324210~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=69fc52a6c7b0e054bd31c5a93f9567a1d7b6f26f94ac37d80489055a01f35d22
