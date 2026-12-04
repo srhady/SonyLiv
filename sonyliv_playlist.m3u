@@ -2,7 +2,9 @@
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 04:20:28 PM 04-12-2026
+# last_update: 04:50:28 PM 04-12-2026
 
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030060/1795674509894934_ISL26_OdishaFC_vs_BengaluruFC_landscape_thumb.jpg" group-title="Live Sports",Odisha FC vs Bengaluru FC - MG Indian Super League 2026-27
+https://sonydaimenew.akamaized.net/hls/live/2120307/footlive0412/ENG/master.m3u8?hdnea=exp=1796431312~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=69c3e2f798db556cd2a3a67a67e2b2df4cb43a82e2583c2e20b1b238b5c5d5f8
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030432/179611719504995_DP-World_27_Nedbank-Golf-Challenge_Day2_landscape_thumb.jpg" group-title="Live Sports",Nedbank Golf Challenge - Day 2 - DP World Tour
-https://sonydaimenew.akamaized.net/hls/live/2120306/Golf_Ned0412/ENG/master.m3u8?hdnea=exp=1796429628~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=bb5ff35f48a5c1988f58a1cab8a40dd19b316a175db0a7a57bd916957d277678
+https://sonydaimenew.akamaized.net/hls/live/2120306/Golf_Ned0412/ENG/master.m3u8?hdnea=exp=1796431312~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=69c3e2f798db556cd2a3a67a67e2b2df4cb43a82e2583c2e20b1b238b5c5d5f8
