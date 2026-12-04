@@ -2,9 +2,9 @@
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 09:50:29 PM 04-12-2026
+# last_update: 10:20:26 PM 04-12-2026
 
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030060/1795703125362934_ISL26_EBFC_vs_PunjabFC_landscape_thumb.jpg" group-title="Live Sports",East Bengal FC vs Punjab FC - MG Indian Super League 2026-27
-https://sonydaimenew.akamaized.net/hls/live/2120299/footlive0412/ENG/master.m3u8?hdnea=exp=1796449428~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=66ba95fb3a191e6cbdec6c79cf2dcb56b55051faddfffb20cb71e06c6c2caa6a
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030529/1796281664543456_Zuffa-Boxing_Prelim-Main-Card_landscape_thumb.jpg" group-title="Live Sports",Prelims & Main Card - Zuffa Boxing
-https://sonydaimenew.akamaized.net/hls/live/2120301/ZuffaBox0412/ENG/master.m3u8?hdnea=exp=1796449428~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=66ba95fb3a191e6cbdec6c79cf2dcb56b55051faddfffb20cb71e06c6c2caa6a
+https://sonydaimenew.akamaized.net/hls/live/2120301/ZuffaBox0412/ENG/master.m3u8?hdnea=exp=1796451181~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=5ffde490968f746d54b92cec15ecbe591e2053f32f37e42b7dc90a7490ea17e9
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030060/1795703125362934_ISL26_EBFC_vs_PunjabFC_landscape_thumb.jpg" group-title="Live Sports",East Bengal FC vs Punjab FC - MG Indian Super League 2026-27
+https://sonydaimenew.akamaized.net/hls/live/2120299/footlive0412/ENG/master.m3u8?hdnea=exp=1796451181~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=5ffde490968f746d54b92cec15ecbe591e2053f32f37e42b7dc90a7490ea17e9
