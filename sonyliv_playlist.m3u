@@ -2,9 +2,9 @@
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 05:20:30 PM 05-12-2026
+# last_update: 05:50:27 PM 05-12-2026
 
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030432/179611720506595_DP-World_27_Nedbank-Golf-Challenge_Day3_landscape_thumb.jpg" group-title="Live Sports",Nedbank Golf Challenge - Day 3 - DP World Tour
-https://sonydaimenew.akamaized.net/hls/live/2120305/Golf_Ned0512/ENG/master.m3u8?hdnea=exp=1796519620~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=0d16f3dc04e1dec468c661cc818f8fe86ba3243eeeea315b3f71702d628ade2c
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030060/1795703966827934_ISL26_FC_Goa_vs_MumbaiCity_FC_landscape_thumb.jpg" group-title="Live Sports",FC Goa vs Mumbai City FC - MG Indian Super League 2026-27
-https://sonydaimenew.akamaized.net/hls/live/2094588/Footlive0512/ENG/master.m3u8?hdnea=exp=1796519620~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=0d16f3dc04e1dec468c661cc818f8fe86ba3243eeeea315b3f71702d628ade2c
+https://sonydaimenew.akamaized.net/hls/live/2094588/Footlive0512/ENG/master.m3u8?hdnea=exp=1796521337~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=bcc6834d5dfca9d2088daa5b6c353b864bc366a6b4784eb4b8afd74ec23b804e
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030432/179611720506595_DP-World_27_Nedbank-Golf-Challenge_Day3_landscape_thumb.jpg" group-title="Live Sports",Nedbank Golf Challenge - Day 3 - DP World Tour
+https://sonydaimenew.akamaized.net/hls/live/2120305/Golf_Ned0512/ENG/master.m3u8?hdnea=exp=1796521337~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=bcc6834d5dfca9d2088daa5b6c353b864bc366a6b4784eb4b8afd74ec23b804e
