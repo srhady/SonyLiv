@@ -2,5 +2,7 @@
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 02:20:28 PM 05-12-2026
+# last_update: 02:50:26 PM 05-12-2026
 
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030432/179611720506595_DP-World_27_Nedbank-Golf-Challenge_Day3_landscape_thumb.jpg" group-title="Live Sports",Nedbank Golf Challenge - Day 3 - DP World Tour
+https://sonydaimenew.akamaized.net/hls/live/2120305/Golf_Ned0512/ENG/master.m3u8?hdnea=exp=1796510583~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b86b3b075bdf806ebb856572916bfecec19d5d19caacf273344b0831282a4689
