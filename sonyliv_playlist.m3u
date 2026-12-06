@@ -2,7 +2,9 @@
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 04:20:29 PM 06-12-2026
+# last_update: 04:50:31 PM 06-12-2026
 
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030263/1795892986628325_ISL_Kerala_Blasters_vs_Churchill_Brothers_live_landscape_thumb.jpg" group-title="Live Sports",Kerala Blasters FC vs Churchill Brothers FC - MG Indian Super League 2026-27
+https://sonydaimenew.akamaized.net/hls/live/2120303/footlive0612/ENG/master.m3u8?hdnea=exp=1796604231~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=6c7e645d77d620753eba0792b2b23a2faeb5ff78399cd32695df73cc2a98b183
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030432/179611721532195_DP-World_27_Nedbank-Golf-Challenge_Day4_landscape_thumb.jpg" group-title="Live Sports",Nedbank Golf Challenge - Day 4 - DP World Tour
-https://sonydaimenew.akamaized.net/hls/live/2120308/Golf_Ned0612/ENG/master.m3u8?hdnea=exp=1796602429~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=3d689765b1639b5e8801a6fba4e943307ba90649c6004237c6306daef7cc629d
+https://sonydaimenew.akamaized.net/hls/live/2120308/Golf_Ned0612/ENG/master.m3u8?hdnea=exp=1796604231~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=6c7e645d77d620753eba0792b2b23a2faeb5ff78399cd32695df73cc2a98b183
