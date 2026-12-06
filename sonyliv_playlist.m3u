@@ -2,9 +2,7 @@
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 08:20:26 PM 06-12-2026
+# last_update: 08:50:27 PM 06-12-2026
 
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030432/179611721532195_DP-World_27_Nedbank-Golf-Challenge_Day4_landscape_thumb.jpg" group-title="Live Sports",Nedbank Golf Challenge - Day 4 - DP World Tour
-https://sonydaimenew.akamaized.net/hls/live/2120308/Golf_Ned0612/ENG/master.m3u8?hdnea=exp=1796616776~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=10445445fda527f2bbf983ad3a3d80404d6cd2d090da5523ad01884ff09cb21f
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030264/1795893981348109_ISL_NorthEast_United_vs_Chennaiyin_live_landscape_thumb.jpg" group-title="Live Sports",NorthEast United FC vs Chennaiyin FC - MG Indian Super League 2026-27
-https://sonydaimenew.akamaized.net/hls/live/2022316/Footlive0612/ENG/master.m3u8?hdnea=exp=1796616776~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=10445445fda527f2bbf983ad3a3d80404d6cd2d090da5523ad01884ff09cb21f
+https://sonydaimenew.akamaized.net/hls/live/2022316/Footlive0612/ENG/master.m3u8?hdnea=exp=1796618550~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=ffe8e21810181ed21e72bb919af134673c2bb07376fc43836e6275c912c5da04
