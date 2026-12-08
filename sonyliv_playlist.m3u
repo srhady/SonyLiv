@@ -2,9 +2,9 @@
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 11:20:28 PM 08-12-2026
+# last_update: 11:50:29 PM 08-12-2026
 
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795611690867706_UCL26_Viking-FK-vs-Feyenoord_live_landscape_thumb.jpg" group-title="Live Sports",Viking FK vs Feyenoord - UEFA Champions League 2026-27
-https://sonydaimenew.akamaized.net/hls/live/2120301/Footlive0812/ENG/master.m3u8?hdnea=exp=1796800318~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=4e32eca02a6904f77dac9da2f5fe35e868d0c902b1f575e1fba7c747304338ce
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795613461477706_UCL26_Villarreal-CF-vs-Sabah-FC_live_landscape_thumb.jpg" group-title="Live Sports",Villarreal CF vs Sabah FC - UEFA Champions League 2026-27
-https://sonydaimenew.akamaized.net/hls/live/2120302/Footlive0812/ENG/master.m3u8?hdnea=exp=1796800318~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=4e32eca02a6904f77dac9da2f5fe35e868d0c902b1f575e1fba7c747304338ce
+https://sonydaimenew.akamaized.net/hls/live/2120302/Footlive0812/ENG/master.m3u8?hdnea=exp=1796802229~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=0212942c76939f58fd7211328a30c8dd9504abc537df4509d335354b45cb50d7
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795611690867706_UCL26_Viking-FK-vs-Feyenoord_live_landscape_thumb.jpg" group-title="Live Sports",Viking FK vs Feyenoord - UEFA Champions League 2026-27
+https://sonydaimenew.akamaized.net/hls/live/2120301/Footlive0812/ENG/master.m3u8?hdnea=exp=1796802229~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=0212942c76939f58fd7211328a30c8dd9504abc537df4509d335354b45cb50d7
