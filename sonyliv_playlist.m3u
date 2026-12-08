@@ -2,7 +2,9 @@
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 08:20:33 PM 08-12-2026
+# last_update: 08:50:27 PM 08-12-2026
 
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030325/1796011736548475_UYL26_MD6_Napoli_vs_Club_Brugge_landscape_thumb.jpg" group-title="Live Sports",Napoli vs Club Brugge - UEFA Youth League 2026-27
-https://sonydaimenew.akamaized.net/hls/live/2120299/Footlive0812/ENG/master.m3u8?hdnea=exp=1796789603~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=e7af0b10df73fd17ecd8c547fc578d94f46c1069b1c8b4f863e69bbe0b67b17c
+https://sonydaimenew.akamaized.net/hls/live/2120299/Footlive0812/ENG/master.m3u8?hdnea=exp=1796791341~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=fbd4bb39a39e41c44da93ca8bae4db21b3d2c1d52eae169a3455d18911c609a9
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030327/1796012722659384_UYL26_MD6_Bayern_vs_SK_Slavia_Praha_landscape_thumb.jpg" group-title="Live Sports",Bayern Munich vs SK Slavia Praha - UEFA Youth League 2026-27
+https://sonydaimenew.akamaized.net/hls/live/2120300/Footlive0812/ENG/master.m3u8?hdnea=exp=1796791341~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=fbd4bb39a39e41c44da93ca8bae4db21b3d2c1d52eae169a3455d18911c609a9
