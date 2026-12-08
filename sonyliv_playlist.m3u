@@ -2,9 +2,21 @@
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 01:20:27 AM 09-12-2026
+# last_update: 01:50:26 AM 09-12-2026
 
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030055/1795672896301264_UCL26_Man-United-vs-RB-Leipzig_live_landscape_thumb.jpg" group-title="Live Sports",Manchester United vs RB Leipzig - UEFA Champions League 2026-27
+https://sonydaimenew.akamaized.net/hls/live/2094587/Footlive0812/ENG/master.m3u8?hdnea=exp=1796809338~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b168684278417f3e74b25212b67752b5f5dde4925ab88da5004e43451849fb43
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795615604861705_UCL26_Athens-FC-vs-Galatasaray_live_landscape_thumb.jpg" group-title="Live Sports",Athens FC vs Galatasaray - UEFA Champions League 2026-27
+https://sonydaimenew.akamaized.net/hls/live/2018457/Footlive0812/ENG/master.m3u8?hdnea=exp=1796809338~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b168684278417f3e74b25212b67752b5f5dde4925ab88da5004e43451849fb43
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795619398975705_UCL26_Aston-Villa-vs-PSG_live_landscape_thumb.jpg" group-title="Live Sports",Aston Villa vs PSG - UEFA Champions League 2026-27
+https://sonydaimenew.akamaized.net/hls/live/2094589/Footlive0812/ENG/master.m3u8?hdnea=exp=1796809338~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b168684278417f3e74b25212b67752b5f5dde4925ab88da5004e43451849fb43
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030369/1795621942432121_UCL26_Bayern_vsSlavia-Praha_live_landscape_thumb.jpg" group-title="Live Sports",Bayern München vs Slavia Praha - UEFA Champions League 2026-27
+https://sonydaimenew.akamaized.net/hls/live/2120303/Footlive0812/ENG/master.m3u8?hdnea=exp=1796809338~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b168684278417f3e74b25212b67752b5f5dde4925ab88da5004e43451849fb43
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030055/1795673357787264_UCL26_Napoli-vs-Club-Brugge_live_landscape_thumb.jpg" group-title="Live Sports",Napoli vs Club Brugge - UEFA Champions League 2026-27
+https://sonydaimenew.akamaized.net/hls/live/2120304/Footlive0812/ENG/master.m3u8?hdnea=exp=1796809338~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b168684278417f3e74b25212b67752b5f5dde4925ab88da5004e43451849fb43
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795611690867706_UCL26_Viking-FK-vs-Feyenoord_live_landscape_thumb.jpg" group-title="Live Sports",Viking FK vs Feyenoord - UEFA Champions League 2026-27
-https://sonydaimenew.akamaized.net/hls/live/2120301/Footlive0812/ENG/master.m3u8?hdnea=exp=1796807597~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=9d22e14867ede0f9a77d73c18dd9f8a1116ae87712ded8d1ed397968a5cd64e1
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795613461477706_UCL26_Villarreal-CF-vs-Sabah-FC_live_landscape_thumb.jpg" group-title="Live Sports",Villarreal CF vs Sabah FC - UEFA Champions League 2026-27
-https://sonydaimenew.akamaized.net/hls/live/2120302/Footlive0812/ENG/master.m3u8?hdnea=exp=1796807597~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=9d22e14867ede0f9a77d73c18dd9f8a1116ae87712ded8d1ed397968a5cd64e1
+https://sonydaimenew.akamaized.net/hls/live/2120301/Footlive0812/ENG/master.m3u8?hdnea=exp=1796809338~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b168684278417f3e74b25212b67752b5f5dde4925ab88da5004e43451849fb43
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795621028312706_UCL26_Barcelona-vs-Man-City-_live_landscape_thumb.jpg" group-title="Live Sports",FC Barcelona vs Manchester City - UEFA Champions League 2026-27
+https://sonydaimenew.akamaized.net/hls/live/2120308/Footlive0812/ENG/master.m3u8?hdnea=exp=1796809338~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b168684278417f3e74b25212b67752b5f5dde4925ab88da5004e43451849fb43
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795619041141706_UCL26_Roma-vs-Sporting_live_landscape_thumb.jpg" group-title="Live Sports",Roma vs Sporting CP - UEFA Champions League 2026-27
+https://sonydaimenew.akamaized.net/hls/live/2120305/footlive0812/ENG/master.m3u8?hdnea=exp=1796809339~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=38bec562d6a060a980fdbce502462aa43c49c6cff18b5c4268ce7e2a813d4664
