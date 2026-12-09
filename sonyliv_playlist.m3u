@@ -2,7 +2,9 @@
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 06:20:29 PM 09-12-2026
+# last_update: 06:50:28 PM 09-12-2026
 
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030324/179592917489271_ISL26_OdishaFC_vs_FC_Goa_live_landscape_thumb.jpg" group-title="Live Sports",Odisha FC vs FC Goa - MG Indian Super League 2026-27
-https://sonydaimenew.akamaized.net/hls/live/2018458/Footlive0912/ENG/master.m3u8?hdnea=exp=1796868829~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=c857a6244ca3e6e1f4895374cf1c2f665aa7efd8a72a24b350518a297763319a
+https://sonydaimenew.akamaized.net/hls/live/2018458/Footlive0912/ENG/master.m3u8?hdnea=exp=1796870628~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=0312c96a6bc2a997af6c66c7b1d005d15f8c33c0b509f4ae3f0059d24559365d
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030327/1796014647537384_UYL26_MD6_Arsenal_vs_Real_Madrid_landscape_thumb.jpg" group-title="Live Sports",Arsenal vs Real Madrid - UEFA Youth League 2026-27
+https://sonydaimenew.akamaized.net/hls/live/2022317/Footlive0912/ENG/master.m3u8?hdnea=exp=1796870628~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=0312c96a6bc2a997af6c66c7b1d005d15f8c33c0b509f4ae3f0059d24559365d
