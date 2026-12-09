@@ -2,19 +2,19 @@
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 02:20:35 AM 10-12-2026
+# last_update: 02:50:30 AM 10-12-2026
 
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795690328846899_UCL26_Arsenal-FC-vs-Real-Madrid_live_landscape_thumb.jpg" group-title="Live Sports",Arsenal FC vs Real Madrid - UEFA Champions League 2026-27
-https://sonydaimenew.akamaized.net/hls/live/2120306/Footlive0912/ENG/master.m3u8?hdnea=exp=1796897635~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=1ac1aa40c733e4e16ebb023c046585169796b2a8fc395e6e0e712250a8f37eb3
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795693266043899_UCL26_LASK-vs-Fenerbahce_live_landscape_thumb.jpg" group-title="Live Sports",LASK vs Fenerbahçe - UEFA Champions League 2026-27
-https://sonydaimenew.akamaized.net/hls/live/2105080/Footlive0912/ENG/master.m3u8?hdnea=exp=1796897635~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=1ac1aa40c733e4e16ebb023c046585169796b2a8fc395e6e0e712250a8f37eb3
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795678116660899_UCL26_Borussia-Dortmund-vs-FC-Internazionale-Milano_live_landscape_thumb.jpg" group-title="Live Sports",Borussia Dortmund vs Inter Milan - UEFA Champions League 2026-27
-https://sonydaimenew.akamaized.net/hls/live/2094590/Footlive0912/ENG/master.m3u8?hdnea=exp=1796897635~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=1ac1aa40c733e4e16ebb023c046585169796b2a8fc395e6e0e712250a8f37eb3
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030385/1795761220215119_UCL26_Stuttgart-vs-LOSC-Lille_live_landscape_thumb.jpg" group-title="Live Sports",Stuttgart vs LOSC Lille - UEFA Champions League 2026-27
-https://sonydaimenew.akamaized.net/hls/live/2037143/Footlive0912/ENG/master.m3u8?hdnea=exp=1796897635~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=1ac1aa40c733e4e16ebb023c046585169796b2a8fc395e6e0e712250a8f37eb3
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030386/1795760677869545_UCL26_Lens-vs-Bodo-Glimt_live_landscape_thumb.jpg" group-title="Live Sports",Lens vs Bodø/Glimt - UEFA Champions League 2026-27
-https://sonydaimenew.akamaized.net/hls/live/2120300/Footlive0912/ENG/master.m3u8?hdnea=exp=1796897635~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=1ac1aa40c733e4e16ebb023c046585169796b2a8fc395e6e0e712250a8f37eb3
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795700218371899_UCL26_Liverpool-vs-FC-Porto_live_landscape_thumb.jpg" group-title="Live Sports",Liverpool vs FC Porto - UEFA Champions League 2026-27
-https://sonydaimenew.akamaized.net/hls/live/2120299/Footlive0912/ENG/master.m3u8?hdnea=exp=1796897635~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=1ac1aa40c733e4e16ebb023c046585169796b2a8fc395e6e0e712250a8f37eb3
+https://sonydaimenew.akamaized.net/hls/live/2105080/Footlive0912/ENG/master.m3u8?hdnea=exp=1796899406~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=241550b865d7b8bfb0f1ff19222295ff4149540947d7b12f3beaa815c01872e3
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030385/1795759963701119_UCL26_PSV_vs_Atletico_live_landscape_thumb.jpg" group-title="Live Sports",PSV vs Atlético de Madrid - UEFA Champions League 2026-27
-https://sonydaimenew.akamaized.net/hls/live/2037142/Footlive0912/ENG/master.m3u8?hdnea=exp=1796897635~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=1ac1aa40c733e4e16ebb023c046585169796b2a8fc395e6e0e712250a8f37eb3
+https://sonydaimenew.akamaized.net/hls/live/2037142/Footlive0912/ENG/master.m3u8?hdnea=exp=1796899406~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=241550b865d7b8bfb0f1ff19222295ff4149540947d7b12f3beaa815c01872e3
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795678116660899_UCL26_Borussia-Dortmund-vs-FC-Internazionale-Milano_live_landscape_thumb.jpg" group-title="Live Sports",Borussia Dortmund vs Inter Milan - UEFA Champions League 2026-27
+https://sonydaimenew.akamaized.net/hls/live/2094590/Footlive0912/ENG/master.m3u8?hdnea=exp=1796899406~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=241550b865d7b8bfb0f1ff19222295ff4149540947d7b12f3beaa815c01872e3
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030386/1795760677869545_UCL26_Lens-vs-Bodo-Glimt_live_landscape_thumb.jpg" group-title="Live Sports",Lens vs Bodø/Glimt - UEFA Champions League 2026-27
+https://sonydaimenew.akamaized.net/hls/live/2120300/Footlive0912/ENG/master.m3u8?hdnea=exp=1796899406~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=241550b865d7b8bfb0f1ff19222295ff4149540947d7b12f3beaa815c01872e3
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795690328846899_UCL26_Arsenal-FC-vs-Real-Madrid_live_landscape_thumb.jpg" group-title="Live Sports",Arsenal FC vs Real Madrid - UEFA Champions League 2026-27
+https://sonydaimenew.akamaized.net/hls/live/2120306/Footlive0912/ENG/master.m3u8?hdnea=exp=1796899406~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=241550b865d7b8bfb0f1ff19222295ff4149540947d7b12f3beaa815c01872e3
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795700218371899_UCL26_Liverpool-vs-FC-Porto_live_landscape_thumb.jpg" group-title="Live Sports",Liverpool vs FC Porto - UEFA Champions League 2026-27
+https://sonydaimenew.akamaized.net/hls/live/2120299/Footlive0912/ENG/master.m3u8?hdnea=exp=1796899406~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=241550b865d7b8bfb0f1ff19222295ff4149540947d7b12f3beaa815c01872e3
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030385/1795761220215119_UCL26_Stuttgart-vs-LOSC-Lille_live_landscape_thumb.jpg" group-title="Live Sports",Stuttgart vs LOSC Lille - UEFA Champions League 2026-27
+https://sonydaimenew.akamaized.net/hls/live/2037143/Footlive0912/ENG/master.m3u8?hdnea=exp=1796899406~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=241550b865d7b8bfb0f1ff19222295ff4149540947d7b12f3beaa815c01872e3
