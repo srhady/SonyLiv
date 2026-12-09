@@ -2,9 +2,9 @@
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 09:20:33 PM 09-12-2026
+# last_update: 09:50:33 PM 09-12-2026
 
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030308/1795972173061842_ISL_Mohun_Bagan_SG_vs_Bengaluru_FC_live_landscape_thumb.jpg" group-title="Live Sports",Mohun Bagan Super Giant vs Bengaluru FC - MG Indian Super League 2026-27
-https://sonydaimenew.akamaized.net/hls/live/2022320/Footlive0912/ENG/master.m3u8?hdnea=exp=1796879549~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=ece27a6b768af00ba618b73f880a25a9491e31ca474e32369bc0c676e133a096
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030327/1796013848661384_UYL26_MD6_PSV_vs_Atletico_landscape_thumb.jpg" group-title="Live Sports",PSV Eindhoven vs Atletico de Madrid - UEFA Youth League 2026-27
-https://sonydaimenew.akamaized.net/hls/live/2037140/Footlive0912/ENG/master.m3u8?hdnea=exp=1796879549~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=ece27a6b768af00ba618b73f880a25a9491e31ca474e32369bc0c676e133a096
+https://sonydaimenew.akamaized.net/hls/live/2037140/Footlive0912/ENG/master.m3u8?hdnea=exp=1796881433~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=133ac06c4dda128937dd550a91571c1e82db8d57e4326e4e8cc4530726f4e891
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030308/1795972173061842_ISL_Mohun_Bagan_SG_vs_Bengaluru_FC_live_landscape_thumb.jpg" group-title="Live Sports",Mohun Bagan Super Giant vs Bengaluru FC - MG Indian Super League 2026-27
+https://sonydaimenew.akamaized.net/hls/live/2022320/Footlive0912/ENG/master.m3u8?hdnea=exp=1796881433~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=133ac06c4dda128937dd550a91571c1e82db8d57e4326e4e8cc4530726f4e891
