@@ -2,9 +2,11 @@
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 08:20:30 PM 09-12-2026
+# last_update: 08:50:29 PM 09-12-2026
 
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030327/1796014647537384_UYL26_MD6_Arsenal_vs_Real_Madrid_landscape_thumb.jpg" group-title="Live Sports",Arsenal vs Real Madrid - UEFA Youth League 2026-27
-https://sonydaimenew.akamaized.net/hls/live/2022317/Footlive0912/ENG/master.m3u8?hdnea=exp=1796876024~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=c119be9449567312c7653e78dea07acfbfbee41d1a86583f8c1b6906a1ca2100
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030327/1796013848661384_UYL26_MD6_PSV_vs_Atletico_landscape_thumb.jpg" group-title="Live Sports",PSV Eindhoven vs Atletico de Madrid - UEFA Youth League 2026-27
+https://sonydaimenew.akamaized.net/hls/live/2037140/Footlive0912/ENG/master.m3u8?hdnea=exp=1796877816~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=dee880afce578a5ca79c8c3557930ce12415ba105ee598a3e445eb6fea1d0ad2
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030308/1795972173061842_ISL_Mohun_Bagan_SG_vs_Bengaluru_FC_live_landscape_thumb.jpg" group-title="Live Sports",Mohun Bagan Super Giant vs Bengaluru FC - MG Indian Super League 2026-27
-https://sonydaimenew.akamaized.net/hls/live/2022320/Footlive0912/ENG/master.m3u8?hdnea=exp=1796876025~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=0fc6bd22d752b03d289c7382fa36409f75e7f5ebab4ff6612c59728a8125d8f6
+https://sonydaimenew.akamaized.net/hls/live/2022320/Footlive0912/ENG/master.m3u8?hdnea=exp=1796877816~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=dee880afce578a5ca79c8c3557930ce12415ba105ee598a3e445eb6fea1d0ad2
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030327/1796014647537384_UYL26_MD6_Arsenal_vs_Real_Madrid_landscape_thumb.jpg" group-title="Live Sports",Arsenal vs Real Madrid - UEFA Youth League 2026-27
+https://sonydaimenew.akamaized.net/hls/live/2022317/Footlive0912/ENG/master.m3u8?hdnea=exp=1796877816~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=dee880afce578a5ca79c8c3557930ce12415ba105ee598a3e445eb6fea1d0ad2
