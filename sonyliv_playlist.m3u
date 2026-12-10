@@ -2,11 +2,7 @@
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 07:20:30 PM 10-12-2026
+# last_update: 07:50:31 PM 10-12-2026
 
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030346/1796024562745426_ISL26_ChennaiyinFC_vs_Churchill_BrothersFC_landscape_thumb.jpg" group-title="Live Sports",Chennaiyin FC vs Churchill Brothers FC - MG Indian Super League 2026-27
-https://sonydaimenew.akamaized.net/hls/live/2094587/Footlive1012/ENG/master.m3u8?hdnea=exp=1796958830~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=801eeb8ba8ed51a615f1b909b1a82aeb29728e2e3a4fb27c2cf753c348a1842c
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030354/1796029288326818_DP-World_27_AfrAsia-Bank-Mauritius-Open_landscape_thumb.jpg" group-title="Live Sports",AfrAsia Bank Mauritius Open - Day 1 - DP World Tour
-https://sonydaimenew.akamaized.net/hls/live/2120302/Golf_Afr1012/ENG/master.m3u8?hdnea=exp=1796958830~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=801eeb8ba8ed51a615f1b909b1a82aeb29728e2e3a4fb27c2cf753c348a1842c
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030346/1796024246789426_ISL26_Kerala_Blasters_vs_Sporting_Club_Delhi_live_landscape_thumb.jpg" group-title="Live Sports",Kerala Blasters FC vs Sporting Club Delhi - MG Indian Super League 2026-27
-https://sonydaimenew.akamaized.net/hls/live/2120305/Footlive1012/ENG/master.m3u8?hdnea=exp=1796958830~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=801eeb8ba8ed51a615f1b909b1a82aeb29728e2e3a4fb27c2cf753c348a1842c
+https://sonydaimenew.akamaized.net/hls/live/2094587/Footlive1012/ENG/master.m3u8?hdnea=exp=1796960631~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=0a78be0e19a425a09b790087fa2226d118d08380b6f54d9cc2954f1220fc906a
