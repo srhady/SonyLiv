@@ -2,9 +2,9 @@
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 06:20:31 PM 10-12-2026
+# last_update: 06:50:33 PM 10-12-2026
 
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030354/1796029288326818_DP-World_27_AfrAsia-Bank-Mauritius-Open_landscape_thumb.jpg" group-title="Live Sports",AfrAsia Bank Mauritius Open - Day 1 - DP World Tour
-https://sonydaimenew.akamaized.net/hls/live/2120302/Golf_Afr1012/ENG/master.m3u8?hdnea=exp=1796955230~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=83fb9b7d207c9c7a345101ecdd8f7848972c0e11c3bfc0c223a66a387f3412d2
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030346/1796024246789426_ISL26_Kerala_Blasters_vs_Sporting_Club_Delhi_live_landscape_thumb.jpg" group-title="Live Sports",Kerala Blasters FC vs Sporting Club Delhi - MG Indian Super League 2026-27
-https://sonydaimenew.akamaized.net/hls/live/2120305/Footlive1012/ENG/master.m3u8?hdnea=exp=1796955231~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=a31ac414c49f28ddceeb4df22bf5cb156cbf015e66b4c6d1b78878489fee4934
+https://sonydaimenew.akamaized.net/hls/live/2120305/Footlive1012/ENG/master.m3u8?hdnea=exp=1796957033~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=6b0f1870bc3ea954029236a8c1bfbe5d594ecbdb1ff2e80e92a6fe5d482d1a61
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030354/1796029288326818_DP-World_27_AfrAsia-Bank-Mauritius-Open_landscape_thumb.jpg" group-title="Live Sports",AfrAsia Bank Mauritius Open - Day 1 - DP World Tour
+https://sonydaimenew.akamaized.net/hls/live/2120302/Golf_Afr1012/ENG/master.m3u8?hdnea=exp=1796957033~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=6b0f1870bc3ea954029236a8c1bfbe5d594ecbdb1ff2e80e92a6fe5d482d1a61
