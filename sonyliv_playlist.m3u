@@ -2,9 +2,9 @@
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 09:20:31 PM 10-12-2026
+# last_update: 09:50:36 PM 10-12-2026
 
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030346/1796024562745426_ISL26_ChennaiyinFC_vs_Churchill_BrothersFC_landscape_thumb.jpg" group-title="Live Sports",Chennaiyin FC vs Churchill Brothers FC - MG Indian Super League 2026-27
-https://sonydaimenew.akamaized.net/hls/live/2094587/Footlive1012/ENG/master.m3u8?hdnea=exp=1796966031~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b45b58d3a93dcd55f0082c892746e58312e7a4ae6748128d5b238b15ef2cdc44
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030519/179556368000042_UECL26_MD5_FC_Kairat_Almaty_vs_Universitatea_Craiova_live_landscape_thumb.jpg" group-title="Live Sports",FC Kairat Almaty vs Universitatea Craiova - MD 5 - UEFA Conference League 2026-27
-https://sonydaimenew.akamaized.net/hls/live/2018458/Footlive1012/ENG/master.m3u8?hdnea=exp=1796966031~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b45b58d3a93dcd55f0082c892746e58312e7a4ae6748128d5b238b15ef2cdc44
+https://sonydaimenew.akamaized.net/hls/live/2018458/Footlive1012/ENG/master.m3u8?hdnea=exp=1796967793~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=bd59ad79ec2ccc16c2f9a5ab38db63efa1a649b47dc78abf2c11b7f995018da5
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030346/1796024562745426_ISL26_ChennaiyinFC_vs_Churchill_BrothersFC_landscape_thumb.jpg" group-title="Live Sports",Chennaiyin FC vs Churchill Brothers FC - MG Indian Super League 2026-27
+https://sonydaimenew.akamaized.net/hls/live/2094587/Footlive1012/ENG/master.m3u8?hdnea=exp=1796967793~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=bd59ad79ec2ccc16c2f9a5ab38db63efa1a649b47dc78abf2c11b7f995018da5
