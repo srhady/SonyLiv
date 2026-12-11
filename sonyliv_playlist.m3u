@@ -2,9 +2,9 @@
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 02:50:27 PM 11-12-2026
+# last_update: 03:20:46 PM 11-12-2026
 
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030964/1796979105992401_AWCU19_11Dec_India_vs_Indonesia_live_landscape_thumb.jpg" group-title="Live Sports",India vs Indonesia - DP World Women's U19 Asia Cup 2026
+https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797030845~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=be69c65672a8cdc574dee368fe138143d5d8198cd14dd76f4cd770d5961a1987
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030438/1796117675123904_DP-World_27_AfrAsia-Bank-Mauritius-Open_Day2_landscape_thumb.jpg" group-title="Live Sports",AfrAsia Bank Mauritius Open - Day 2 - DP World Tour
-https://sonydaimenew.akamaized.net/hls/live/2094587/Golf_Afr1112/ENG/master.m3u8?hdnea=exp=1797028939~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=abf2132dd52c8c3a96f58a6812470bc153c9338b20391e8af770756417b00081
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030909/1796906470343697_AWCU19_11Dec_India_vs_Indonesia_live_landscape_thumb.jpg" group-title="Live Sports",India vs Indonesia - DP World Women's U19 Asia Cup 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797028939~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=abf2132dd52c8c3a96f58a6812470bc153c9338b20391e8af770756417b00081
+https://sonydaimenew.akamaized.net/hls/live/2094587/Golf_Afr1112/ENG/master.m3u8?hdnea=exp=1797030846~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=e91fe0112e5de81fb79ee16cb267ac83f2faa285e35bbfbeac0384fa6146a894
