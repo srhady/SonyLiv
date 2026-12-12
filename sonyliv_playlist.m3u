@@ -2,7 +2,9 @@
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 01:50:32 PM 12-12-2026
+# last_update: 02:20:28 PM 12-12-2026
 
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030438/1796117684421905_DP-World_27_AfrAsia-Bank-Mauritius-Open_Day3_landscape_thumb.jpg" group-title="Live Sports",AfrAsia Bank Mauritius Open - Day 3 - DP World Tour
+https://sonydaimenew.akamaized.net/hls/live/2120304/Golf_Afr1212/ENG/master.m3u8?hdnea=exp=1797113600~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=1fb7d3f637b054b882a320fead8f2df91bd8aef167863998cbef17f3601ce168
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030965/1796980847093863_AWCU19_12Dec_UAE_vs_Nepal_live_landscape_thumb.jpg" group-title="Live Sports",UAE vs Nepal - DP World Women's U19 Asia Cup 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797111759~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=93504a0ae9f79bb4e36b51ffa5360f8812fc9945fcf1350d5930026655ee0c7b
+https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797113600~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=1fb7d3f637b054b882a320fead8f2df91bd8aef167863998cbef17f3601ce168
