@@ -2,9 +2,7 @@
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 10:50:36 AM 13-12-2026
+# last_update: 11:20:29 AM 13-12-2026
 
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030841/1796801621392338_UFC335_live_landscape_thumb.jpg" group-title="Live Sports",UFC 335 - Oliveira vs Lopes
-https://sonydaimenew.akamaized.net/hls/live/2120302/UFC_UFC31212/ENG/master.m3u8?hdnea=exp=1797187436~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b091b585673ff2759ecc678599d39e643e15959ce63b77dacb7ba4502d59a604
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030976/1796986346126592_AWCU19_13Dec_Indonesia_vs_Thailand_live_landscape_thumb.jpg" group-title="Live Sports",Indonesia vs Thailand - DP World Women's U19 Asia Cup 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797187436~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b091b585673ff2759ecc678599d39e643e15959ce63b77dacb7ba4502d59a604
+https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797189229~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=c952c5dc8c0e6ce774a4c8c2dcdd5ccfd2758538c4afa69ab0bb3e7ef4ddc999
