@@ -2,11 +2,11 @@
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 04:50:33 PM 13-12-2026
+# last_update: 05:20:30 PM 13-12-2026
 
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030978/1796975026372392_AWCU19_13Dec_India_vs_Pakistan_live_landscape_thumb.jpg" group-title="Live Sports",India vs Pakistan - DP World Women's U19 Asia Cup 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797208958~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=009ae6ad89a7bec1f8202a019a5521c991b730e5b9fbee31973579fb61d8d3ac
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030438/1796117693695905_DP-World_27_AfrAsia-Bank-Mauritius-Open_Day4_landscape_thumb.jpg" group-title="Live Sports",AfrAsia Bank Mauritius Open - Day 4 - DP World Tour
-https://sonydaimenew.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/master.m3u8?hdnea=exp=1797208958~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=009ae6ad89a7bec1f8202a019a5521c991b730e5b9fbee31973579fb61d8d3ac
+https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797210816~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=e870ae5da067d074d846543655a51bf5a032098c2729172c0ce6463a68dc9631
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796236612740912_ISL26_MumbaiCityFC_vs_EastBengalFC_landscape_thumb.jpg" group-title="Live Sports",Mumbai City FC vs East Bengal FC - MG Indian Super League 2026-27
-https://sonydaimenew.akamaized.net/hls/live/2094587/Footlive1312/ENG/master.m3u8?hdnea=exp=1797208959~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=8d3629b3ff69995fa94a374071dfa449abb15ca1447011cd5bd1855817394b95
+https://sonydaimenew.akamaized.net/hls/live/2094587/Footlive1312/ENG/master.m3u8?hdnea=exp=1797210816~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=e870ae5da067d074d846543655a51bf5a032098c2729172c0ce6463a68dc9631
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030438/1796117693695905_DP-World_27_AfrAsia-Bank-Mauritius-Open_Day4_landscape_thumb.jpg" group-title="Live Sports",AfrAsia Bank Mauritius Open - Day 4 - DP World Tour
+https://sonydaimenew.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/master.m3u8?hdnea=exp=1797210816~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=e870ae5da067d074d846543655a51bf5a032098c2729172c0ce6463a68dc9631
