@@ -2,11 +2,9 @@
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 06:20:25 PM 13-12-2026
+# last_update: 06:50:28 PM 13-12-2026
 
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796236612740912_ISL26_MumbaiCityFC_vs_EastBengalFC_landscape_thumb.jpg" group-title="Live Sports",Mumbai City FC vs East Bengal FC - MG Indian Super League 2026-27
-https://sonydaimenew.akamaized.net/hls/live/2094587/Footlive1312/ENG/master.m3u8?hdnea=exp=1797214335~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b5a83e502ddc8ac1154691279f3708c8c26a177fe75531ce47418fb5ea6e6a70
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030978/1796975026372392_AWCU19_13Dec_India_vs_Pakistan_live_landscape_thumb.jpg" group-title="Live Sports",India vs Pakistan - DP World Women's U19 Asia Cup 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797214335~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b5a83e502ddc8ac1154691279f3708c8c26a177fe75531ce47418fb5ea6e6a70
+https://sonydaimenew.akamaized.net/hls/live/2094587/Footlive1312/ENG/master.m3u8?hdnea=exp=1797216109~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=62dca45651b516cc5968e42c14c428108ea75ba62f35def6a45a53d85ef70bd2
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030438/1796117693695905_DP-World_27_AfrAsia-Bank-Mauritius-Open_Day4_landscape_thumb.jpg" group-title="Live Sports",AfrAsia Bank Mauritius Open - Day 4 - DP World Tour
-https://sonydaimenew.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/master.m3u8?hdnea=exp=1797214335~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b5a83e502ddc8ac1154691279f3708c8c26a177fe75531ce47418fb5ea6e6a70
+https://sonydaimenew.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/master.m3u8?hdnea=exp=1797216109~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=62dca45651b516cc5968e42c14c428108ea75ba62f35def6a45a53d85ef70bd2
