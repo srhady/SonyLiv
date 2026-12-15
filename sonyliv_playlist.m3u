@@ -2,7 +2,9 @@
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 10:20:28 AM 15-12-2026
+# last_update: 10:50:27 AM 15-12-2026
 
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030824/1796797257141479_NZ-W_vs_BAN-W_3rd-T20I_live_landscape_thumb.jpg" group-title="Live Sports",3rd T20I - Bangladesh Women's Tour of New Zealand 2026
-https://sonydaimenew.akamaized.net/hls/live/2120301/criclive1512/ENG/master.m3u8?hdnea=exp=1797358428~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=8ee0baabe3183da6b3e47b6bea7e4100e81e3fa8c52b91907a93ed350660a2a7
+https://sonydaimenew.akamaized.net/hls/live/2120301/criclive1512/ENG/master.m3u8?hdnea=exp=1797360226~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=44a81fcd9cdb0b218ed06592502a52fc0de6fe9d127d925c6f011d586d1a728a
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030995/1796994575913298_AWCU19_15Dec_India_vs_Thailand_live_landscape_thumb.jpg" group-title="Live Sports",India vs Thailand - DP World Women's U19 Asia Cup 2026
+https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797360226~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=44a81fcd9cdb0b218ed06592502a52fc0de6fe9d127d925c6f011d586d1a728a
