@@ -2,7 +2,7 @@
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 02:20:29 PM 16-12-2026
+# last_update: 02:50:28 PM 16-12-2026
 
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031034/1797141624427820_AWCU19_15Dec_Bangladesh_vs_UAE_live_landscape_thumb.jpg" group-title="Live Sports",Bangladesh vs UAE - DP World Women's U19 Asia Cup 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797459161~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=fb672d24c5336a60964f73a9f8ca75c3e9745c7bad5603aa8c4b05d905f29068
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031035/1797142168387720_AWCU19_15Dec_Sri_Lanka_vs_Nepal_live_landscape_thumb.jpg" group-title="Live Sports",Sri Lanka vs Nepal - DP World Women's U19 Asia Cup 2026
+https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797460927~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=a11cd150ce3d66412a95a3095061a29b5c11b1b04c120b36a547afcc354fd9be
