@@ -2,7 +2,9 @@
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 06:50:31 PM 16-12-2026
+# last_update: 07:20:32 PM 16-12-2026
 
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796239179780912_ISL26_OdishaFC_vs_SportingClubDelhi_landscape_thumb.jpg" group-title="Live Sports",Odisha FC vs Sporting Club Delhi - MG Indian Super League 2026-27
+https://sonydaimenew.akamaized.net/hls/live/2120301/footlive1612/ENG/master.m3u8?hdnea=exp=1797477232~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=f1ed0f106317b3fe8c700141aae6dfcd2a654316411efa5c319c7d9f31c09d48
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796238729745912_ISL26_ChennaiyinFC_vs_Inter_Kashi_landscape_thumb.jpg" group-title="Live Sports",Chennaiyin FC vs Inter Kashi - MG Indian Super League 2026-27
-https://sonydaimenew.akamaized.net/hls/live/2120304/footlive1612/ENG/master.m3u8?hdnea=exp=1797475431~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=bc20a3e9d2a8e606f38e0cd6a62d34d9f37362435c6d2bf0d1471556fec5571a
+https://sonydaimenew.akamaized.net/hls/live/2120304/footlive1612/ENG/master.m3u8?hdnea=exp=1797477232~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=f1ed0f106317b3fe8c700141aae6dfcd2a654316411efa5c319c7d9f31c09d48
