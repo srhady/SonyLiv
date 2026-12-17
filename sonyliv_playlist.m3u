@@ -2,7 +2,9 @@
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 06:50:28 PM 17-12-2026
+# last_update: 07:20:37 PM 17-12-2026
 
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796298317148168_ISL26_MumbaiCityFCvs_MBSG_landscape_thumb.jpg" group-title="Live Sports",Mumbai City FC vs Mohun Bagan Super Giant - MG Indian Super League 2026-27
-https://sonydaimenew.akamaized.net/hls/live/2120307/Footlive1712/ENG/master.m3u8?hdnea=exp=1797561821~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=124b745b4e7eb92416723d6511f6b4d2680e023ec695a738057e2595d9597603
+https://sonydaimenew.akamaized.net/hls/live/2120307/Footlive1712/ENG/master.m3u8?hdnea=exp=1797563637~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=f8afb11053f90a4225ec9846cfe1e77627a5a56c297196d4f92ae2e9504dfccb
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796309942616168_ISL26_BengaluruFC_vs_EastBengalFC_landscape_thumb.jpg" group-title="Live Sports",Bengaluru FC vs East Bengal FC - MG Indian Super League 2026-27
+https://sonydaimenew.akamaized.net/hls/live/2120299/Footlive1712/ENG/master.m3u8?hdnea=exp=1797563637~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=f8afb11053f90a4225ec9846cfe1e77627a5a56c297196d4f92ae2e9504dfccb
