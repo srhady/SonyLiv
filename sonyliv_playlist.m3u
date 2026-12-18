@@ -2,7 +2,9 @@
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 10:20:26 AM 18-12-2026
+# last_update: 10:50:26 AM 18-12-2026
 
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031216/1797492194396749_AWCU19_18Dec_SF_SL_vs_PAK_live_landscape_thumb.jpg" group-title="Live Sports",Sri Lanka vs Pakistan - Semi-Final - DP World Women's U19 Asia Cup 2026
+https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797619426~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=3d8dfa2434e433a8e935e6174a97cf24f10f8c8bfc25e4c75f737d456623ea2e
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797494888897945_NZ-W_vs_BAN-W_1st-ODI_live_landscape_thumb.jpg" group-title="Live Sports",1st ODI - Bangladesh Women's Tour of New Zealand 2026
-https://sonydaimenew.akamaized.net/hls/live/2037143/Criclive1712/ENG/master.m3u8?hdnea=exp=1797617509~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=42a4a366201d9c6164f02ddbd3809b9e6ec448ce244f37bf21c8657f2e932439
+https://sonydaimenew.akamaized.net/hls/live/2037143/Criclive1712/ENG/master.m3u8?hdnea=exp=1797619426~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=3d8dfa2434e433a8e935e6174a97cf24f10f8c8bfc25e4c75f737d456623ea2e
