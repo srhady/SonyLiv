@@ -2,9 +2,9 @@
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 07:20:33 PM 20-12-2026
+# last_update: 07:50:39 PM 20-12-2026
 
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310599912168_ISL26_OdishaFC_vs_Kerala_BlastersFC_landscape_thumb.jpg" group-title="Live Sports",Odisha FC vs Kerala Blasters FC - MG Indian Super League 2026-27
-https://sonydaimenew.akamaized.net/hls/live/2120306/Footlive2012/ENG/master.m3u8?hdnea=exp=1797822833~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=62d832ac9537a4bf9675f0202eed873a62d40ce0053ddf1edf8283ff0c6f0769
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310189683168_ISL26_SportingClubDelhi_vs_ChurchillBrothersFC_landscape_thumb.jpg" group-title="Live Sports",Sporting Club Delhi vs Churchill Brothers FC - MG Indian Super League 2026-27
-https://sonydaimenew.akamaized.net/hls/live/2120303/Footlive2012/ENG/master.m3u8?hdnea=exp=1797822833~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=62d832ac9537a4bf9675f0202eed873a62d40ce0053ddf1edf8283ff0c6f0769
+https://sonydaimenew.akamaized.net/hls/live/2120303/Footlive2012/ENG/master.m3u8?hdnea=exp=1797824586~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b593948576d13067686cb961176ae600c1dd4f23520bb05e14e28144c3a84afe
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310599912168_ISL26_OdishaFC_vs_Kerala_BlastersFC_landscape_thumb.jpg" group-title="Live Sports",Odisha FC vs Kerala Blasters FC - MG Indian Super League 2026-27
+https://sonydaimenew.akamaized.net/hls/live/2120306/Footlive2012/ENG/master.m3u8?hdnea=exp=1797824586~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b593948576d13067686cb961176ae600c1dd4f23520bb05e14e28144c3a84afe
