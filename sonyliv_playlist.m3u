@@ -2,9 +2,7 @@
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 07:20:36 PM 22-12-2026
+# last_update: 07:50:35 PM 22-12-2026
 
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796318603351168_ISL26_BengaluruFC_vs_punjabFC_landscape_thumb.jpg" group-title="Live Sports",Bengaluru FC vs Punjab FC - MG Indian Super League 2026-27
-https://sonydaimenew.akamaized.net/hls/live/2120299/footlive2212/ENG/master.m3u8?hdnea=exp=1797995636~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=cfc2acfa6bcbc81241d852c638f178c7defe3a4aaf16953e518e039569c188c7
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796318935035168_ISL26_FCGoa_vs_MohunBaganSG_landscape_thumb.jpg" group-title="Live Sports",FC Goa vs Mohun Bagan Super Giant - MG Indian Super League 2026-27
-https://sonydaimenew.akamaized.net/hls/live/2120303/footlive2212/ENG/master.m3u8?hdnea=exp=1797995636~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=cfc2acfa6bcbc81241d852c638f178c7defe3a4aaf16953e518e039569c188c7
+https://sonydaimenew.akamaized.net/hls/live/2120303/footlive2212/ENG/master.m3u8?hdnea=exp=1797997355~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=804f73ab87439b25462817ef4e9347c588b91f449b5dd5991b2814dd758f219b
