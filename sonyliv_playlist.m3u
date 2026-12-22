@@ -2,5 +2,7 @@
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 04:20:34 PM 22-12-2026
+# last_update: 04:50:33 PM 22-12-2026
 
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796318603351168_ISL26_BengaluruFC_vs_punjabFC_landscape_thumb.jpg" group-title="Live Sports",Bengaluru FC vs Punjab FC - MG Indian Super League 2026-27
+https://sonydaimenew.akamaized.net/hls/live/2120299/footlive2212/ENG/master.m3u8?hdnea=exp=1797986575~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=15f9b598598dcd873dbd140f72b0c9f9489bc178def5f6f9e46b592d5bd387b5
