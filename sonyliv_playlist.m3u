@@ -2,9 +2,7 @@
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 05:20:32 AM 02-01-2027
+# last_update: 05:50:44 AM 02-01-2027
 
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031486/1798282704103871_SuperSmash_Womens_Wellington_Blaze_vs_Otago_Sparks_landscape_thumb.jpg" group-title="Live Sports",Wellington Blaze vs Otago Sparks - Women's Super Smash 2026/27
-https://sonydaimenew.akamaized.net/hls/live/2120301/criclive0101/ENG/master.m3u8?hdnea=exp=1798895632~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=575013fdcaa35b63a2a7a73c2320dcca64b7f32b9026ea8b2e35313bb07ed528
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031651/1798707272905385_United_Cup_Italy-vs-Denmark_Day2_Day-Session_live_landscape_thumb.jpg" group-title="Live Sports",Day 2 - United Cup 2027
-https://sonydaimenew.akamaized.net/hls/live/2120300/Tennis_U0101/ENG/master.m3u8?hdnea=exp=1798895632~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=575013fdcaa35b63a2a7a73c2320dcca64b7f32b9026ea8b2e35313bb07ed528
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031654/1798708831331811_United_Cup_2027_day2_live_landscape_thumb.jpg" group-title="Live Sports",Day 2 - United Cup 2027
+https://sonydaimenew.akamaized.net/hls/live/2120300/Tennis_U0101/ENG/master.m3u8?hdnea=exp=1798897444~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=6c4de35d6c7320aaedad8ed9a1569845cac6d79a57ca1dfa24654d415f3d6ea1
