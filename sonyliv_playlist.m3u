@@ -2,5 +2,7 @@
 # name: SonyLiv Matches Full Data
 # telegram: https://t.me/livesportsplay
 # owner: Md Sohanur Rahman Hady
-# last_update: 04:20:33 AM 02-01-2027
+# last_update: 04:50:31 AM 02-01-2027
 
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031651/1798707272905385_United_Cup_Italy-vs-Denmark_Day2_Day-Session_live_landscape_thumb.jpg" group-title="Live Sports",Day 2 - United Cup 2027
+https://sonydaimenew.akamaized.net/hls/live/2120300/Tennis_U0101/ENG/master.m3u8?hdnea=exp=1798893767~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=3c572844c9123204fd4d6e9c4038568b84f731841de90cdfd4b9924efea40bef
